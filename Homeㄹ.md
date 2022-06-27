@@ -3,10 +3,12 @@
 * 회의 기록용 : Google Docs
 * 정보 공유용 : Discord
 
+
 ## 2. 어떤 기술 스택을 사용할까? 
 * React
 * Node.js
 * JavaScript
+
 
 ## 3. 공용 레포  
 GitHub을 사용
